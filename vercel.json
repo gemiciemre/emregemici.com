@@ -5,7 +5,7 @@
   "buildCommand": "",
   "outputDirectory": "site",
   "trailingSlash": true,
-  "redirects": [{ "source": "/tr", "destination": "/", "permanent": true }],
+  "redirects": [{ "source": "/tr/", "destination": "/", "permanent": true }],
   "headers": [
     { "source": "/font/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }] },
     { "source": "/img/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }

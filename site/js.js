@@ -101,4 +101,5 @@ olcek();addEventListener('resize',olcek);document.fonts?.ready.then(olcek);
 setTimeout(()=>{new Image().src=getComputedStyle(kok).getPropertyValue('--zb').match(/url\(["']?(.*?)["']?\)/)[1].replace(/^.*img\//,KO+'img/')},900);
 
 for(const a of $$('.app'))a.dataset.baslik=($('h1',a).textContent.trim()||'AppGeode').replace(/\s+/g,' ');
-{const id=kimlik();if(id)ac(id,{hemen:true})}
+// doğrudan bağlantıyla gelinmişse geride ana ekran yoktur; kapatınca geri gitmez, ana ekranı açar
+{const id=kimlik();if(id){derin=history.state?.derin||2;history.replaceState({derin},'');ac(id,{hemen:true})}}
