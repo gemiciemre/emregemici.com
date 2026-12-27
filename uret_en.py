@@ -43,13 +43,11 @@ M=[
 ('>İletişime geç</a>','>Get in touch</a>',1),('cv/Emre_Gemici_CV_TR.pdf','cv/Emre_Gemici_CV_EN.pdf',1),('CV’mi indir','Download CV',1),
 # deneyim
 ('tabindex="-1">Deneyim<','tabindex="-1">Experience<',1),('<span class="yl">Bugün</span>','<span class="yl">Present</span>',1),
-('<p class="rl">Kurucu</p><p>InvenTally, Sprig ve Wrenstitch’i uçtan uca geliştirdim. Üçü&nbsp;de yayında.</p>','<p class="rl">Founder</p><p>Built InvenTally, Sprig and Wrenstitch from idea to release. All&nbsp;three&nbsp;are&nbsp;live.</p>',1),
-('<p class="rl">iOS Geliştirici</p><p>100’den fazla ekranı SwiftUI ile yeniden tasarladım.</p>','<p class="rl">iOS Engineer</p><p>Redesigned more than 100 screens with SwiftUI.</p>',1),
-('Google Oyun ve Uygulama Akademisi','Google Game and Application Academy',1),
-('<p class="rl">Bursiyer</p><p>Flutter, yapay zekâ ve proje yönetimi eğitimi aldım.</p>','<p class="rl">Scholar</p><p>Trained in Flutter, AI and project management.</p>',1),
-('Bağımsız çalışma','Independent work',1),
-('<p class="rl">Android Geliştirici</p><p>Kotlin ve Jetpack Compose ile Android uygulamaları geliştirdim.</p>','<p class="rl">Android Developer</p><p>Built Android apps with Kotlin and Jetpack Compose.</p>',1),
-('<h2>Kamu kurumu</h2><p class="rl">Sistem Yöneticisi</p><p>1.000’den fazla kişinin kullandığı Cisco ağlarını ve veri merkezini yönettim.</p>','<h2>Public sector</h2><p class="rl">System Administrator</p><p>Managed the Cisco networks and data center used by more than 1,000 people.</p>',1),
+('<h2>Kurucu ve Mobil Uygulama Geliştirici</h2><p class="rl">AppGeode</p><p>InvenTally, Sprig ve Wrenstitch’i uçtan uca geliştirdim. Üçü&nbsp;de yayında.</p>','<h2>Founder and Mobile App Developer</h2><p class="rl">AppGeode</p><p>Built InvenTally, Sprig and Wrenstitch from idea to release. All&nbsp;three&nbsp;are&nbsp;live.</p>',1),
+('<h2>iOS Geliştirici</h2><p class="rl">Abonesepeti</p><p>100’den fazla ekranı SwiftUI ile yeniden tasarladım, yükleme sürelerini&nbsp;%35&nbsp;azalttım.</p>','<h2>iOS Engineer</h2><p class="rl">Abonesepeti</p><p>Redesigned more than 100 screens with SwiftUI and cut load times by&nbsp;35%.</p>',1),
+('<h2>Mobil Uygulama Geliştirici (Bursiyer)</h2><p class="rl">Google Oyun ve Uygulama Akademisi</p><p>Flutter, yapay zekâ ve proje yönetimi eğitimi aldım.</p>','<h2>Mobile Application Developer (Scholar)</h2><p class="rl">Google Game and Application Academy</p><p>Trained in Flutter, AI and project management.</p>',1),
+('<h2>Android Geliştirici</h2><p class="rl">Bağımsız Geliştirici</p><p>Kotlin ve Jetpack Compose ile Android uygulamaları geliştirdim.</p>','<h2>Android Developer</h2><p class="rl">Independent Developer</p><p>Built Android apps with Kotlin and Jetpack Compose.</p>',1),
+('<h2>Sistem Yöneticisi</h2><p class="rl">Kamu Kurumu</p><p>1.000’den fazla kişinin kullandığı Cisco ağlarını ve veri merkezini yönettim.</p>','<h2>System Administrator</h2><p class="rl">Public Sector Organization</p><p>Managed the Cisco networks and data center used by more than 1,000 people.</p>',1),
 # yazılarım
 ('tabindex="-1">Yazılarım<','tabindex="-1">Writing<',1),('Ağustos 2025, İngilizce','August 2025',1),
 ('Bir uygulama ağır bir iş yaparken ekranı nasıl akıcı kalır? iOS’ta bunu sağlayan kuyrukları, öncelikleri ve sık yapılan hataları örneklerle anlattım.','How does the screen stay smooth while an app does heavy work? I&nbsp;explain the queues and priorities behind it on iOS, and the common mistakes, with&nbsp;examples.',1),
