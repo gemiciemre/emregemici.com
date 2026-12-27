@@ -39,7 +39,7 @@ M=[
 ('Kariyerime sistem yöneticisi olarak başladım. Bu deneyimin etkisiyle bir uygulamanın arayüzü kadar altyapısına da önem veriyorum.','I started my career as a system administrator. That’s why I care as much about an app’s infrastructure as&nbsp;its&nbsp;interface.',1),
 ('<p><a class="uy"','<p>I built <a class="uy"',1),
 ('Sprig</a> ve <span class="bir">','Sprig</a> and <span class="bir">',1),
-('Wrenstitch</a>’i</span> bu yaklaşımla geliştirdim. Yapay zekâdan hem geliştirirken hem de ürünlerin içinde yararlanıyorum.','Wrenstitch</a></span> with that in mind. I&nbsp;use AI both while building and inside the products.',1),
+('Wrenstitch</a>’i</span> bu yaklaşımla geliştirdim. Yapay zekâdan hem geliştirirken hem de ürünlerin içinde&nbsp;yararlanıyorum.','Wrenstitch</a></span> with that in mind. I&nbsp;use AI both while building and inside the products.',1),
 ('>İletişime geç</a>','>Get in touch</a>',1),('cv/Emre_Gemici_CV_TR.pdf','cv/Emre_Gemici_CV_EN.pdf',1),('CV’mi indir','Download CV',1),
 # deneyim
 ('tabindex="-1">Deneyim<','tabindex="-1">Experience<',1),('<span class="yl">Bugün</span>','<span class="yl">Present</span>',1),
